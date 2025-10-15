@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 98%; /* Off-White - #FAFAFA */
+    --foreground: 0 0% 20%; /* Charcoal Gray - #333333 */
+
+    --card: 0 0% 100%; /* White */
+    --card-foreground: 0 0% 20%;
+
+    --popover: 0 0% 100%; /* White */
+    --popover-foreground: 0 0% 20%;
+
+    --primary: 204 79% 63%; /* Sky Blue - #56B4E9 */
+    --primary-foreground: 0 0% 100%; /* White */
+
+    --secondary: 195 53% 79%; /* Pale Blue - #ADD8E6 */
+    --secondary-foreground: 0 0% 20%;
+
+    --muted: 0 0% 96%; /* Lighter Gray */
+    --muted-foreground: 0 0% 47%; /* Light Gray - #777777 */
+
+    --accent: 204 79% 63%; /* Sky Blue - #56B4E9 */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 30 40% 98%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 204 79% 63%; /* Sky Blue */
+
+    --radius: 0.75rem;
+    
+    /* Poetic design tokens */
+    --gradient-warm: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)));
+    --gradient-soft: linear-gradient(180deg, hsl(var(--background)), hsl(0 0% 96%));
+    --shadow-soft: 0 4px 20px -4px hsl(204 79% 63% / 0.15);
+    --shadow-elegant: 0 8px 30px -8px hsl(204 79% 63% / 0.2);
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 0 0% 8%; /* Dark Gray */
+    --foreground: 0 0% 98%; /* Off-White */
+
+    --card: 0 0% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 204 79% 73%; /* Lighter Sky Blue */
+    --primary-foreground: 0 0% 10%;
+
+    --secondary: 195 53% 49%; /* Darker Pale Blue */
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 204 79% 73%; /* Lighter Sky Blue */
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 204 79% 73%;
+    
+    --gradient-warm: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)));
+    --gradient-soft: linear-gradient(180deg, hsl(var(--background)), hsl(0 0% 12%));
+    --shadow-soft: 0 4px 20px -4px hsl(204 79% 33% / 0.2);
+    --shadow-elegant: 0 8px 30px -8px hsl(204 79% 33% / 0.25);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Alumni Sans', 'Alumni Sans', Tamil serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Alumni Sans', 'Noto Sans Tamil', serif;
+  }
+  
+  .tamil-text {
+    font-family: 'Alumni Sans Tamil', serif;
+  }
+}
+
+@layer utilities {
+  .gradient-warm {
+    background: var(--gradient-warm);
+  }
+  
+  .gradient-soft {
+    background: var(--gradient-soft);
+  }
+  
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .shadow-elegant {
+    box-shadow: var(--shadow-elegant);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  .font-kaushan {
+    font-family: 'Kaushan Script', cursive;
+  }
+}
